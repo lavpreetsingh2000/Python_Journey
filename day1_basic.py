@@ -1,0 +1,1 @@
+print("Hello, I am Lavi. My developer journey starts today.")
